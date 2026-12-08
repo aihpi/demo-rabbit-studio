@@ -260,9 +260,9 @@ If the specification and the original file disagree, open the original in `03_or
 
 ## Issues and the project board
 
-Found a defect, have a question or want to take a task? Open the [list of issues](https://github.com/aihpi/demo-rabbit-studio/issues) or create a [new issue](https://github.com/aihpi/demo-rabbit-studio/issues/new/choose) with one of the templates. Every new issue appears on the [AIHPI project board](https://github.com/orgs/aihpi/projects/3).
+Found a defect, have a question or want to take a task? Open the [list of issues](https://github.com/aihpi/demo-rabbit-studio/issues) or create a [new issue](https://github.com/aihpi/demo-rabbit-studio/issues/new/choose) with one of the templates. Every new issue appears on the [project board of this repository](https://github.com/orgs/aihpi/projects/27).
 
-Note for maintainers: `.github/workflows/add-issue-to-project.yml` adds the issue to the board. It needs a token in the secret `ADD_ISSUE_TO_PROJECT`, because the workflow's own `GITHUB_TOKEN` cannot write to organisation projects. This repository is public, so it inherits the organisation-level secret and nothing needs to be set.
+Note for maintainers: the issue forms in `.github/ISSUE_TEMPLATE/` add the issue to the board through their `projects` key, under the account of the person who opens it. No workflow, token or secret is involved.
 
 ## License
 
